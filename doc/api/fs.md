@@ -4336,8 +4336,8 @@ added: REPLACEME
     `FileHandle` instead of opening `path`. If `fd` is specified, `path` is
     ignored.
   * `mode` {integer} The file mode. Default: `0o666`.
-  * `autoClose` {boolean} Close the file descriptor when the stream ends or is
-    aborted. Default: `true`.
+  * `autoClose` {boolean} Close the file descriptor when the stream ends,
+    errors, or is aborted. Default: `true`.
   * `start` {integer} The byte offset to write at.
   * `highWaterMark` {integer} Number of bytes to buffer before backpressure.
     Default: the value set by [`stream.setDefaultHighWaterMark()`][], otherwise
